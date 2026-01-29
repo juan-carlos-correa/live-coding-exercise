@@ -1,0 +1,16 @@
+{
+  "name": "task-manager-interview",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install": "npm run install-all",
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "test": "npm --prefix backend test && npm --prefix frontend test",
+    "test:backend": "npm --prefix backend test",
+    "test:frontend": "npm --prefix frontend test"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
